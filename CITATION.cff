@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "controlits: controlled interrupted time series in Python"
+abstract: "Open Python implementation of 21 segmented-regression formulations for including a control series in interrupted time series analyses (CITS, difference-in-differences, ITS of the difference, control as covariate, uncontrolled ITS; linear trends and restricted cubic splines; Driscoll-Kraay, Newey-West and FGLS errors), with a reproducible simulation study following Manca, Mackay and Lewsey (2026). Research and education use only."
+type: software
+authors:
+  - family-names: "Boustani Hezarani"
+    given-names: "Hossein"
+    orcid: "https://orcid.org/0009-0007-8481-0498"
+    affiliation: "Decadentry"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/Decadentry/controlits"
+keywords:
+  - interrupted time series
+  - controlled interrupted time series
+  - difference-in-differences
+  - segmented regression
+  - simulation study
+  - public health
+references:
+  - type: article
+    title: "Are We in Control? How Best to Include a Control Group in Interrupted Time Series Designs: A Simulation Study"
+    authors:
+      - family-names: "Manca"
+        given-names: "Francesco"
+      - family-names: "Mackay"
+        given-names: "Daniel"
+      - family-names: "Lewsey"
+        given-names: "Jim"
+    journal: "Journal of Evaluation in Clinical Practice"
+    year: 2026
+    volume: 32
+    issue: 4
+    start: e70466
+    doi: "10.1111/jep.70466"

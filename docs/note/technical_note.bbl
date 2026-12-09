@@ -1,0 +1,93 @@
+\begin{thebibliography}{11}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Manca et~al.(2026)Manca, Mackay, and Lewsey]{manca2026}
+Francesco Manca, Daniel Mackay, and Jim Lewsey.
+\newblock Are we in control? how best to include a control group in interrupted
+  time series designs: A simulation study.
+\newblock \emph{Journal of Evaluation in Clinical Practice}, 32\penalty0
+  (4):\penalty0 e70466, 2026.
+\newblock \doi{10.1111/jep.70466}.
+
+\bibitem[Lopez~Bernal et~al.(2017)Lopez~Bernal, Cummins, and
+  Gasparrini]{lopezbernal2017}
+James Lopez~Bernal, Steven Cummins, and Antonio Gasparrini.
+\newblock Interrupted time series regression for the evaluation of public
+  health interventions: a tutorial.
+\newblock \emph{International Journal of Epidemiology}, 46\penalty0
+  (1):\penalty0 348--355, 2017.
+\newblock \doi{10.1093/ije/dyw098}.
+
+\bibitem[Lopez~Bernal et~al.(2018)Lopez~Bernal, Cummins, and
+  Gasparrini]{lopezbernal2018}
+James Lopez~Bernal, Steven Cummins, and Antonio Gasparrini.
+\newblock The use of controls in interrupted time series studies of public
+  health interventions.
+\newblock \emph{International Journal of Epidemiology}, 47\penalty0
+  (6):\penalty0 2082--2093, 2018.
+\newblock \doi{10.1093/ije/dyy135}.
+
+\bibitem[Driscoll and Kraay(1998)]{driscoll1998}
+John~C. Driscoll and Aart~C. Kraay.
+\newblock Consistent covariance matrix estimation with spatially dependent
+  panel data.
+\newblock \emph{Review of Economics and Statistics}, 80\penalty0 (4):\penalty0
+  549--560, 1998.
+\newblock \doi{10.1162/003465398557825}.
+
+\bibitem[Hoechle(2007)]{hoechle2007}
+Daniel Hoechle.
+\newblock Robust standard errors for panel regressions with cross-sectional
+  dependence.
+\newblock \emph{The Stata Journal}, 7\penalty0 (3):\penalty0 281--312, 2007.
+\newblock \doi{10.1177/1536867X0700700301}.
+
+\bibitem[Harrell(2015)]{harrell2015}
+Frank~E. Harrell.
+\newblock \emph{Regression Modeling Strategies}.
+\newblock Springer Series in Statistics. Springer, Cham, 2nd edition, 2015.
+\newblock \doi{10.1007/978-3-319-19425-7}.
+
+\bibitem[White(1980)]{white1980}
+Halbert White.
+\newblock A heteroskedasticity-consistent covariance matrix estimator and a
+  direct test for heteroskedasticity.
+\newblock \emph{Econometrica}, 48\penalty0 (4):\penalty0 817--838, 1980.
+\newblock \doi{10.2307/1912934}.
+
+\bibitem[Newey and West(1987)]{newey1987}
+Whitney~K. Newey and Kenneth~D. West.
+\newblock A simple, positive semi-definite, heteroskedasticity and
+  autocorrelation consistent covariance matrix.
+\newblock \emph{Econometrica}, 55\penalty0 (3):\penalty0 703--708, 1987.
+\newblock \doi{10.2307/1913610}.
+
+\bibitem[Seabold and Perktold(2010)]{seabold2010}
+Skipper Seabold and Josef Perktold.
+\newblock Statsmodels: Econometric and statistical modeling with python.
+\newblock In \emph{Proceedings of the 9th Python in Science Conference}, pages
+  92--96, 2010.
+\newblock \doi{10.25080/Majora-92bf1922-011}.
+
+\bibitem[O'Neill et~al.(2016)O'Neill, Kreif, Grieve, Sutton, and
+  Sekhon]{oneill2016}
+Stephen O'Neill, No{\'e}mi Kreif, Richard Grieve, Matthew Sutton, and
+  Jasjeet~S. Sekhon.
+\newblock Estimating causal effects: considering three alternatives to
+  difference-in-differences estimation.
+\newblock \emph{Health Services and Outcomes Research Methodology},
+  16:\penalty0 1--21, 2016.
+\newblock \doi{10.1007/s10742-016-0146-8}.
+
+\bibitem[Morris et~al.(2019)Morris, White, and Crowther]{morris2019}
+Tim~P. Morris, Ian~R. White, and Michael~J. Crowther.
+\newblock Using simulation studies to evaluate statistical methods.
+\newblock \emph{Statistics in Medicine}, 38\penalty0 (11):\penalty0 2074--2102,
+  2019.
+\newblock \doi{10.1002/sim.8086}.
+
+\end{thebibliography}

@@ -1,0 +1,76 @@
+{
+  "targets": {
+    "homo_24": 0.8,
+    "het_312": "0.65-0.68",
+    "homo_312": 0.95,
+    "het_24": "0.24-0.25"
+  },
+  "grid": [
+    {
+      "lambda_slope": 2.0,
+      "x_sd": 0.4,
+      "homo_24": 0.858,
+      "het_int_312": 0.521
+    },
+    {
+      "lambda_slope": 2.0,
+      "x_sd": 0.55,
+      "homo_24": 0.624,
+      "het_int_312": 0.503
+    },
+    {
+      "lambda_slope": 2.0,
+      "x_sd": 0.7,
+      "homo_24": 0.4325,
+      "het_int_312": 0.494
+    },
+    {
+      "lambda_slope": 2.5,
+      "x_sd": 0.4,
+      "homo_24": 0.965,
+      "het_int_312": 0.658
+    },
+    {
+      "lambda_slope": 2.5,
+      "x_sd": 0.55,
+      "homo_24": 0.807,
+      "het_int_312": 0.65
+    },
+    {
+      "lambda_slope": 2.5,
+      "x_sd": 0.7,
+      "homo_24": 0.6165,
+      "het_int_312": 0.641
+    },
+    {
+      "lambda_slope": 3.0,
+      "x_sd": 0.4,
+      "homo_24": 0.9965,
+      "het_int_312": 0.78
+    },
+    {
+      "lambda_slope": 3.0,
+      "x_sd": 0.55,
+      "homo_24": 0.9175,
+      "het_int_312": 0.771
+    },
+    {
+      "lambda_slope": 3.0,
+      "x_sd": 0.7,
+      "homo_24": 0.7645,
+      "het_int_312": 0.768
+    }
+  ],
+  "chosen": {
+    "lambda_slope": 2.5,
+    "x_sd": 0.55
+  },
+  "checks_seed99_2000reps": {
+    "homo_24": 0.816,
+    "homo_312": 1.0,
+    "het_int_24": 0.09,
+    "het_int_312": 0.6675,
+    "het_ctl_24": 0.102,
+    "het_ctl_312": 0.7485
+  }
+}

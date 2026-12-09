@@ -1,0 +1,13 @@
+{
+  "title": "controlits: controlled interrupted time series in Python",
+  "upload_type": "software",
+  "description": "<p>Open Python implementation of 21 segmented-regression formulations for including a control series in interrupted time series analyses (CITS, difference-in-differences, ITS of the difference, control as covariate, uncontrolled ITS; linear trends and restricted cubic splines; Driscoll-Kraay, Newey-West and FGLS errors), with a reproducible simulation study following Manca, Mackay and Lewsey (J Eval Clin Pract 2026; doi:10.1111/jep.70466). Independent implementation; not endorsed by the paper's authors. Research and education use only.</p>",
+  "creators": [
+    {"name": "Boustani Hezarani, Hossein", "orcid": "0009-0007-8481-0498", "affiliation": "Decadentry"}
+  ],
+  "keywords": ["interrupted time series", "controlled interrupted time series", "difference-in-differences", "segmented regression", "simulation study", "policy evaluation", "public health"],
+  "license": "MIT",
+  "related_identifiers": [
+    {"identifier": "10.1111/jep.70466", "relation": "isDerivedFrom", "resource_type": "publication-article", "scheme": "doi"}
+  ]
+}

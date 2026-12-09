@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "controlits"
+version = "1.0.0"
+description = "Controlled interrupted time series in Python: compare ways to include a control series (CITS, DiD, ITS of the difference, splines) with a reproducible simulation study"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Hossein Boustani Hezarani"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.9"]
+keywords = ["interrupted time series", "controlled interrupted time series", "difference-in-differences", "segmented regression", "policy evaluation", "simulation study", "public health", "oral health"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4", "statsmodels>=0.14"]
+experiments = ["matplotlib>=3.6"]
+
+[project.scripts]
+controlits = "controlits.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

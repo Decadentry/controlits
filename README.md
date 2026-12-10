@@ -176,6 +176,8 @@ AIC runs with different seeds (the paper-grid rows use the same datasets). Model
 
 ## How to cite
 
+Technical note (PDF, CC BY 4.0): [10.5281/zenodo.25073827](https://doi.org/10.5281/zenodo.25073827).
+
 Please cite the software (see [CITATION.cff](CITATION.cff); Software DOI: [10.5281/zenodo.25073754](https://doi.org/10.5281/zenodo.25073754) (v1.0.0; all versions: [10.5281/zenodo.25073753](https://doi.org/10.5281/zenodo.25073753))) and the source paper:
 
 > Manca F, Mackay D, Lewsey J. Are We in Control? How Best to Include a Control Group in Interrupted Time Series

@@ -1,6 +1,7 @@
 # controlits
 
 [![tests](https://github.com/Decadentry/controlits/actions/workflows/tests.yml/badge.svg)](https://github.com/Decadentry/controlits/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25073754.svg)](https://doi.org/10.5281/zenodo.25073754)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 
@@ -175,7 +176,7 @@ AIC runs with different seeds (the paper-grid rows use the same datasets). Model
 
 ## How to cite
 
-Please cite the software (see [CITATION.cff](CITATION.cff); DOI added on release) and the source paper:
+Please cite the software (see [CITATION.cff](CITATION.cff); Software DOI: [10.5281/zenodo.25073754](https://doi.org/10.5281/zenodo.25073754) (v1.0.0; all versions: [10.5281/zenodo.25073753](https://doi.org/10.5281/zenodo.25073753))) and the source paper:
 
 > Manca F, Mackay D, Lewsey J. Are We in Control? How Best to Include a Control Group in Interrupted Time Series
 > Designs: A Simulation Study. J Eval Clin Pract. 2026;32(4):e70466. doi:10.1111/jep.70466

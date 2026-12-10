@@ -9,6 +9,14 @@ authors:
     orcid: "https://orcid.org/0009-0007-8481-0498"
     affiliation: "Decadentry"
 version: "1.0.0"
+doi: "10.5281/zenodo.25073754"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25073753"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.25073754"
+    description: "Version 1.0.0"
 date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/Decadentry/controlits"
